@@ -1951,18 +1951,42 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // ==========================================
-  // FLOATING HERO RELEASE WIDGET (WAR IS HELL)
+  // CINEMATIC NEW SINGLE LAUNCH MODAL (WAR IS HELL)
   // ==========================================
-  const floatingReleaseCard = document.getElementById('war-is-hell-floating');
-  const closeFloatingReleaseBtn = document.getElementById('close-floating-release');
-  if (floatingReleaseCard && closeFloatingReleaseBtn) {
-    closeFloatingReleaseBtn.addEventListener('click', (e) => {
-      e.preventDefault();
-      e.stopPropagation();
-      floatingReleaseCard.classList.add('is-closed');
-      setTimeout(() => {
-        floatingReleaseCard.style.display = 'none';
-      }, 320);
+  const releaseModal = document.getElementById('war-is-hell-modal');
+  const releaseModalClose = document.getElementById('release-modal-close');
+  const releaseModalBackdrop = document.getElementById('release-modal-backdrop');
+
+  function openReleaseModal() {
+    if (!releaseModal) return;
+    releaseModal.classList.add('active');
+    releaseModal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeReleaseModal() {
+    if (!releaseModal) return;
+    releaseModal.classList.remove('active');
+    releaseModal.setAttribute('aria-hidden', 'true');
+    const otherModalOpen = document.querySelector('.lyrics-modal.active, .privacy-modal.active, .lightbox-modal.active');
+    if (!otherModalOpen) {
+      document.body.style.overflow = '';
+    }
+  }
+
+  if (releaseModal) {
+    setTimeout(openReleaseModal, 250);
+    if (releaseModalClose) releaseModalClose.addEventListener('click', closeReleaseModal);
+    if (releaseModalBackdrop) releaseModalBackdrop.addEventListener('click', closeReleaseModal);
+    releaseModal.querySelectorAll('.release-modal-action-close').forEach(btn => {
+      btn.addEventListener('click', () => {
+        closeReleaseModal();
+      });
+    });
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && releaseModal.classList.contains('active')) {
+        closeReleaseModal();
+      }
     });
   }
 

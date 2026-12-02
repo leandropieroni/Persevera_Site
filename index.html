@@ -73,7 +73,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
   <!-- Main CSS -->
-  <link rel="stylesheet" href="assets/css/style.css?v=9.7">
+  <link rel="stylesheet" href="assets/css/style.css?v=9.9">
 </head>
 <body>
 
@@ -256,46 +256,6 @@
           </a>
         </div>
       </div>
-
-      <!-- FLOATING CORNER RELEASE WIDGET: WAR IS HELL -->
-      <aside class="hero-floating-release" id="war-is-hell-floating" role="region" aria-label="New Single War is Hell">
-        <button type="button" class="floating-release-close" id="close-floating-release" aria-label="Fechar destaque" title="Fechar">
-          <i class="fa-solid fa-xmark"></i>
-        </button>
-
-        <div class="floating-release-thumb">
-          <img
-            src="assets/images/singles/06-war-is-hell-wide.jpg"
-            alt="Persevera - War is Hell"
-            srcset="assets/images/mobile/singles/06-war-is-hell-wide.jpg 480w, assets/images/singles/06-war-is-hell-wide.jpg 1400w"
-            sizes="(max-width: 768px) 160px, 320px"
-            decoding="async"
-          >
-          <button type="button" class="floating-thumb-play btn-watch-theater" data-videoid="iftDVTx3WW0" data-title="War is Hell" aria-label="Watch War is Hell Official Video">
-            <i class="fa-solid fa-play"></i>
-          </button>
-          <span class="floating-release-badge">
-            <span class="spotlight-pulse"></span>
-            <span data-i18n="spotlight_badge">OUT NOW • NEW SINGLE</span>
-          </span>
-        </div>
-
-        <div class="floating-release-body">
-          <div class="floating-release-eyebrow" data-i18n="spotlight_subtitle">OFFICIAL SINGLE & ANIMATED MUSIC VIDEO • 2026</div>
-          <h3 class="floating-release-title">WAR IS HELL</h3>
-          <div class="floating-release-actions">
-            <button type="button" class="floating-btn floating-btn-play btn-play-track" data-audio-src="assets/audio/singles/06-war-is-hell.mp3?v=9.6" data-title="War is Hell" data-album="2º Álbum • 2026+">
-              <i class="fa-solid fa-play"></i> <span data-i18n="spotlight_btn_listen">Listen Now</span>
-            </button>
-            <button type="button" class="floating-btn floating-btn-video btn-watch-theater" data-videoid="iftDVTx3WW0" data-title="War is Hell">
-              <i class="fa-brands fa-youtube"></i> <span data-i18n="spotlight_btn_youtube">YouTube</span>
-            </button>
-            <button type="button" class="floating-btn floating-btn-lyrics btn-lyrics-modal" data-track-index="13" data-track-title="War is Hell" title="Lyrics">
-              <i class="fa-solid fa-align-left"></i>
-            </button>
-          </div>
-        </div>
-      </aside>
 
       <!-- Scroll Indicator -->
       <a href="#musicas" class="hero-scroll-indicator" aria-label="Discover the sound">
@@ -2591,6 +2551,61 @@
 
   <!-- LIGHTBOX MODAL FOR PHOTOS -->
   
+  <!-- CINEMATIC NEW SINGLE LAUNCH MODAL: WAR IS HELL -->
+  <div class="release-modal" id="war-is-hell-modal" aria-hidden="true" role="dialog" aria-labelledby="release-modal-title">
+    <div class="release-modal-backdrop" id="release-modal-backdrop"></div>
+    <div class="release-modal-dialog">
+      <button type="button" class="release-modal-close" id="release-modal-close" aria-label="Fechar janela de lançamento" title="Fechar">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="release-modal-hero">
+        <img
+          src="assets/images/singles/06-war-is-hell-wide.jpg"
+          alt="Persevera - War is Hell (Official Single Cover)"
+          class="release-modal-img"
+          srcset="assets/images/mobile/singles/06-war-is-hell-wide.jpg 480w, assets/images/singles/06-war-is-hell-wide.jpg 1400w"
+          sizes="(max-width: 768px) 95vw, 840px"
+          decoding="async"
+        >
+        <div class="release-modal-hero-fade"></div>
+        <span class="release-modal-badge">
+          <span class="spotlight-pulse"></span>
+          <span data-i18n="spotlight_badge">OUT NOW • NEW SINGLE</span>
+        </span>
+        <button type="button" class="release-modal-play-center btn-watch-theater release-modal-action-close" data-videoid="iftDVTx3WW0" data-title="War is Hell" aria-label="Watch War is Hell Official Video">
+          <i class="fa-solid fa-play"></i>
+        </button>
+      </div>
+
+      <div class="release-modal-content">
+        <div class="release-modal-eyebrow">
+          <i class="fa-solid fa-fire-flame-curved"></i>
+          <span data-i18n="spotlight_subtitle">OFFICIAL SINGLE & ANIMATED MUSIC VIDEO • 2026</span>
+        </div>
+        <h2 class="release-modal-title" id="release-modal-title">WAR IS HELL</h2>
+        <p class="release-modal-desc" data-i18n="spotlight_desc">
+          Our brand-new heavy metal single is officially out! An anti-war epic forged with Persevera's signature triple-guitar assault, now available with its official animated music video on YouTube.
+        </p>
+
+        <div class="release-modal-actions">
+          <button type="button" class="btn btn-primary btn-play-track release-modal-action-close" data-audio-src="assets/audio/singles/06-war-is-hell.mp3?v=9.6" data-title="War is Hell" data-album="2º Álbum • 2026+">
+            <i class="fa-solid fa-play"></i> <span data-i18n="spotlight_btn_listen">Listen Now</span>
+          </button>
+          <button type="button" class="btn btn-secondary btn-watch-theater release-modal-action-close" data-videoid="iftDVTx3WW0" data-title="War is Hell">
+            <i class="fa-brands fa-youtube"></i> <span data-i18n="spotlight_btn_video">Watch Official Video</span>
+          </button>
+          <a href="https://www.youtube.com/watch?v=iftDVTx3WW0" target="_blank" rel="noopener" class="btn btn-outline">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> <span data-i18n="spotlight_btn_youtube">YouTube</span>
+          </a>
+          <button type="button" class="btn btn-outline btn-lyrics-modal release-modal-action-close" data-track-index="13" data-track-title="War is Hell">
+            <i class="fa-solid fa-align-left"></i> <span data-i18n="btn_lyrics">Lyrics</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- OFFICIAL TRACK LYRICS MODAL -->
   <div class="lyrics-modal" id="lyrics-modal" aria-hidden="true" role="dialog" aria-labelledby="lyrics-modal-title">
     <div class="lyrics-modal-backdrop" id="lyrics-backdrop"></div>
@@ -2816,8 +2831,8 @@
   </aside>
 
   <!-- Scripts -->
-  <script src="assets/js/translations.js?v=9.7"></script>
-  <script src="assets/js/lyrics-data.js?v=9.7"></script>
-  <script src="assets/js/main.js?v=9.7"></script>
+  <script src="assets/js/translations.js?v=9.8"></script>
+  <script src="assets/js/lyrics-data.js?v=9.8"></script>
+  <script src="assets/js/main.js?v=9.8"></script>
 </body>
 </html>
