@@ -73,7 +73,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
   <!-- Main CSS -->
-  <link rel="stylesheet" href="assets/css/style.css?v=9.5">
+  <link rel="stylesheet" href="assets/css/style.css?v=9.7">
 </head>
 <body>
 
@@ -247,15 +247,55 @@
               <span data-i18n="hero_feat2_sub">13 Conceptual Tracks</span>
             </div>
           </div>
-          <div class="highlight-item">
+          <a href="#musicas" class="highlight-item highlight-item-new" id="hero-open-singles-badge">
             <i class="fa-solid fa-skull"></i>
             <div>
               <strong data-i18n="hero_feat3_title">New Single</strong>
-              <span data-i18n="hero_feat3_sub">War is Hell (Coming Soon)</span>
+              <span data-i18n="hero_feat3_sub">War is Hell (Out Now!)</span>
             </div>
-          </div>
+          </a>
         </div>
       </div>
+
+      <!-- FLOATING CORNER RELEASE WIDGET: WAR IS HELL -->
+      <aside class="hero-floating-release" id="war-is-hell-floating" role="region" aria-label="New Single War is Hell">
+        <button type="button" class="floating-release-close" id="close-floating-release" aria-label="Fechar destaque" title="Fechar">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="floating-release-thumb">
+          <img
+            src="assets/images/singles/06-war-is-hell-wide.jpg"
+            alt="Persevera - War is Hell"
+            srcset="assets/images/mobile/singles/06-war-is-hell-wide.jpg 480w, assets/images/singles/06-war-is-hell-wide.jpg 1400w"
+            sizes="(max-width: 768px) 160px, 320px"
+            decoding="async"
+          >
+          <button type="button" class="floating-thumb-play btn-watch-theater" data-videoid="iftDVTx3WW0" data-title="War is Hell" aria-label="Watch War is Hell Official Video">
+            <i class="fa-solid fa-play"></i>
+          </button>
+          <span class="floating-release-badge">
+            <span class="spotlight-pulse"></span>
+            <span data-i18n="spotlight_badge">OUT NOW • NEW SINGLE</span>
+          </span>
+        </div>
+
+        <div class="floating-release-body">
+          <div class="floating-release-eyebrow" data-i18n="spotlight_subtitle">OFFICIAL SINGLE & ANIMATED MUSIC VIDEO • 2026</div>
+          <h3 class="floating-release-title">WAR IS HELL</h3>
+          <div class="floating-release-actions">
+            <button type="button" class="floating-btn floating-btn-play btn-play-track" data-audio-src="assets/audio/singles/06-war-is-hell.mp3?v=9.6" data-title="War is Hell" data-album="2º Álbum • 2026+">
+              <i class="fa-solid fa-play"></i> <span data-i18n="spotlight_btn_listen">Listen Now</span>
+            </button>
+            <button type="button" class="floating-btn floating-btn-video btn-watch-theater" data-videoid="iftDVTx3WW0" data-title="War is Hell">
+              <i class="fa-brands fa-youtube"></i> <span data-i18n="spotlight_btn_youtube">YouTube</span>
+            </button>
+            <button type="button" class="floating-btn floating-btn-lyrics btn-lyrics-modal" data-track-index="13" data-track-title="War is Hell" title="Lyrics">
+              <i class="fa-solid fa-align-left"></i>
+            </button>
+          </div>
+        </div>
+      </aside>
 
       <!-- Scroll Indicator -->
       <a href="#musicas" class="hero-scroll-indicator" aria-label="Discover the sound">
@@ -668,7 +708,7 @@
           </div>
         </div>
 
-        <!-- GEOMIND-STYLE CAROUSEL 2: SINGLES (SEGUNDO ÁLBUM - 5 TRACKS) -->
+        <!-- GEOMIND-STYLE CAROUSEL 2: SINGLES (SEGUNDO ÁLBUM - 6 TRACKS) -->
         <div class="geomind-carousel-wrapper" id="carousel-singles-wrapper">
           <button class="geomind-arrow prev singles-arrow" id="arrow-prev-singles" aria-label="Previous Singles">
             <i class="fa-solid fa-chevron-left"></i>
@@ -676,7 +716,34 @@
 
           <div class="geomind-viewport" id="viewport-singles">
             <div class="geomind-track singles-track" id="track-singles">
-              <div class="geomind-card" data-card-index="0" data-src="assets/audio/singles/01-broken-world.mp3?v=8.0" data-title="Broken World" data-album="2º Álbum • 2026+">
+              <div class="geomind-card" data-card-index="0" data-src="assets/audio/singles/06-war-is-hell.mp3?v=9.6" data-title="War is Hell" data-album="2º Álbum • 2026+">
+                <!-- Artwork (Top Half) -->
+                <div class="geomind-card-art">
+                  <img src="assets/images/singles/06-war-is-hell.jpg" alt="War is Hell Artwork" class="geomind-art-img" data-art-slot="singles-06" srcset="assets/images/mobile/singles/06-war-is-hell.jpg 480w, assets/images/singles/06-war-is-hell.jpg 1400w" sizes="(max-width: 768px) 140px, 1400px" decoding="async">
+                  <div class="geomind-art-overlay">
+                    <span class="geomind-badge" style="background: rgba(255, 51, 85, 0.9); color: #fff;">NEW • SINGLE 06</span>
+                    <span class="geomind-track-num">06</span>
+                  </div>
+                  <div class="geomind-art-title-bar">
+                    <h3 class="geomind-title-on-art">War is Hell</h3>
+                  </div>
+                </div>
+                <!-- Body (Middle) -->
+                <div class="geomind-card-body">
+                  <div class="geomind-meta-row">
+                    <div class="geomind-meta-tag"><i class="fa-solid fa-fire"></i> <span>2º Álbum • 2026+</span></div>
+                    <button class="btn-lyrics-modal" data-track-index="13" data-track-title="War is Hell" title="Ver Letra Oficial"><i class="fa-solid fa-align-left"></i> <span data-i18n="btn_lyrics">Lyrics</span></button>
+                  </div>
+                  <p class="geomind-desc" data-i18n="s_track9_desc">Brand-new anti-war heavy metal epic with crushing riffs, soaring triple guitars, and official animated music video.</p>
+                </div>
+                <!-- Action Button (Bottom) -->
+                <div class="geomind-card-action">
+                  <button class="geomind-card-btn btn-play-track" data-audio-src="assets/audio/singles/06-war-is-hell.mp3?v=9.6" data-title="War is Hell" data-album="2º Álbum • 2026+">
+                    <i class="fa-solid fa-play"></i> <span data-i18n="btn_play_track">Ouvir Faixa</span>
+                  </button>
+                </div>
+              </div>
+              <div class="geomind-card" data-card-index="1" data-src="assets/audio/singles/01-broken-world.mp3?v=8.0" data-title="Broken World" data-album="2º Álbum • 2026+">
                 <!-- Artwork (Top Half) -->
                 <div class="geomind-card-art">
                   <img src="assets/images/singles/01-broken-world.jpg" alt="Broken World Artwork" class="geomind-art-img" data-art-slot="singles-01" srcset="assets/images/mobile/singles/01-broken-world.jpg 480w, assets/images/singles/01-broken-world.jpg 1400w" sizes="(max-width: 768px) 140px, 1400px" decoding="async" loading="lazy">
@@ -808,7 +875,7 @@
             <div class="geomind-indicator-track">
               <div class="geomind-indicator-pill red-pill" id="indicator-singles"></div>
             </div>
-            <span class="geomind-counter-label red-counter" id="counter-singles">01 / 05</span>
+            <span class="geomind-counter-label red-counter" id="counter-singles">01 / 06</span>
           </div>
         </div>
 
@@ -996,8 +1063,8 @@
           <div class="video-player-frame">
             <iframe 
               id="main-video-iframe"
-              src="https://www.youtube.com/embed/UD6TgeVOR3w?enablejsapi=1&feature=oembed" 
-              title="Persevera - Broken World (Official Music Video)" 
+              src="https://www.youtube.com/embed/iftDVTx3WW0?enablejsapi=1&feature=oembed" 
+              title="Persevera - War is Hell (Official Music Video)" 
               frameborder="0" 
               referrerpolicy="strict-origin-when-cross-origin"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" 
@@ -1007,7 +1074,7 @@
               id="main-video-native"
               controls
               preload="metadata"
-              poster="https://img.youtube.com/vi/UD6TgeVOR3w/hqdefault.jpg"
+              poster="https://img.youtube.com/vi/iftDVTx3WW0/hqdefault.jpg"
               style="display: none;">
             </video>
           </div>
@@ -1015,8 +1082,8 @@
           <div class="video-now-info">
             <div class="v-details">
               <span class="v-badge"><i class="fa-solid fa-play"></i> <span data-i18n="video_playing_badge">NOW PLAYING</span></span>
-              <h3 id="video-current-title" data-i18n="v_c1_title">Broken World</h3>
-              <p id="video-current-desc" data-i18n="v_c1_desc">Single marcante com videoclipe oficial gravado com a formação reunida.</p>
+              <h3 id="video-current-title" data-i18n="v_warishell_title">War is Hell</h3>
+              <p id="video-current-desc" data-i18n="v_warishell_desc">New single with official animated music video — an anti-war heavy metal epic with three frontline guitars.</p>
             </div>
             <a href="https://www.youtube.com/@perseverametalband?sub_confirmation=1" target="_blank" rel="noopener" class="btn-yt-sub">
               <i class="fa-brands fa-youtube"></i> <span data-i18n="yt_subscribe_btn">Subscribe to Channel</span>
@@ -1026,10 +1093,10 @@
           <!-- Video Category Filter Tabs -->
           <div class="video-filter-tabs">
             <button class="video-tab-btn active" data-filter="all">
-              <i class="fa-solid fa-layer-group"></i> <span data-i18n="vtab_all">ALL VIDEOS</span> <span class="tab-badge">20</span>
+              <i class="fa-solid fa-layer-group"></i> <span data-i18n="vtab_all">ALL VIDEOS</span> <span class="tab-badge">21</span>
             </button>
             <button class="video-tab-btn" data-filter="animated">
-              <i class="fa-solid fa-wand-magic-sparkles"></i> <span data-i18n="vtab_animated">ANIMATED CLIPS (3)</span> <span class="tab-badge purple-badge">3</span>
+              <i class="fa-solid fa-wand-magic-sparkles"></i> <span data-i18n="vtab_animated">ANIMATED CLIPS (4)</span> <span class="tab-badge purple-badge">4</span>
             </button>
             <button class="video-tab-btn" data-filter="clips">
               <i class="fa-solid fa-film"></i> <span data-i18n="vtab_clips">OFFICIAL CLIPS & TRIBUTES (4)</span> <span class="tab-badge red-badge">4</span>
@@ -1047,8 +1114,21 @@
 
             <div class="video-carousel-viewport" id="vcarousel-viewport">
               <div class="video-carousel-track" id="vcarousel-track">
+            <!-- 0. Latest Release: War is Hell (Official Animated Music Video on YouTube) -->
+            <div class="video-card active" data-category="animated" data-videoid="iftDVTx3WW0" data-title="War is Hell" data-desc-key="v_warishell_desc" data-title-key="v_warishell_title" data-desc="New single with official animated music video — an anti-war heavy metal epic with three frontline guitars.">
+              <div class="v-thumb">
+                <img src="https://img.youtube.com/vi/iftDVTx3WW0/hqdefault.jpg" alt="War is Hell (Official Music Video)" loading="lazy">
+                <div class="v-play-overlay"><i class="fa-solid fa-play"></i></div>
+                <span class="v-track-badge clip-badge"><i class="fa-solid fa-fire"></i> <span data-i18n="badge_new_clip">NOVO CLIPE</span></span>
+              </div>
+              <div class="v-card-info">
+                <h4 data-i18n="v_warishell_title">War is Hell</h4>
+                <span data-i18n="v_warishell_sub">Official Animated Music Video • 2026</span>
+              </div>
+            </div>
+
             <!-- 1. Official Live-Action Clips -->
-            <div class="video-card active" data-category="clips" data-videoid="UD6TgeVOR3w" data-local-video="assets/video/broken-world.mp4" data-title="Broken World" data-desc-key="v_c1_desc" data-title-key="v_c1_title" data-desc="Anthemic single with cinematic music video recorded with the reunited lineup.">
+            <div class="video-card" data-category="clips" data-videoid="UD6TgeVOR3w" data-local-video="assets/video/broken-world.mp4" data-title="Broken World" data-desc-key="v_c1_desc" data-title-key="v_c1_title" data-desc="Anthemic single with cinematic music video recorded with the reunited lineup.">
               <div class="v-thumb">
                 <img src="https://img.youtube.com/vi/UD6TgeVOR3w/hqdefault.jpg" alt="Broken World" loading="lazy">
                 <div class="v-play-overlay"><i class="fa-solid fa-play"></i></div>
@@ -2639,7 +2719,7 @@
           <li>Selling My Soul (Sabbath Cover)</li>
           <li>Sad But True (Metallica Cover)</li>
           <li>Broken World & To the Unknown</li>
-          <li>War is Hell (Coming Soon)</li>
+          <li>War is Hell (New Single • 2026)</li>
         </ul>
       </div>
 
@@ -2736,8 +2816,8 @@
   </aside>
 
   <!-- Scripts -->
-  <script src="assets/js/translations.js?v=9.5"></script>
-  <script src="assets/js/lyrics-data.js?v=9.5"></script>
-  <script src="assets/js/main.js?v=9.5"></script>
+  <script src="assets/js/translations.js?v=9.7"></script>
+  <script src="assets/js/lyrics-data.js?v=9.7"></script>
+  <script src="assets/js/main.js?v=9.7"></script>
 </body>
 </html>

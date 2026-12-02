@@ -310,7 +310,8 @@ document.addEventListener('DOMContentLoaded', () => {
     { title: 'Famine', album: 'Genesis (2023)', src: 'assets/audio/11-famine.mp3?v=4.4', cover: 'assets/images/tracks/11-famine.jpg' },
     { title: 'Death', album: 'Genesis (2023)', src: 'assets/audio/12-death.mp3?v=4.4', cover: 'assets/images/tracks/12-death.png' },
     { title: 'The Last Horseman', album: 'Genesis (2023)', src: 'assets/audio/13-the-last-horseman.mp3?v=4.4', cover: 'assets/images/tracks/13-the-last-horseman.jpg' },
-    // Singles (2nd Album - 5 Tracks)
+    // Singles (2nd Album - 6 Tracks)
+    { title: 'War is Hell', album: '2º Álbum • 2026+', src: 'assets/audio/singles/06-war-is-hell.mp3?v=9.6', cover: 'assets/images/singles/06-war-is-hell.jpg' },
     { title: 'Broken World', album: '2º Álbum • 2026+', src: 'assets/audio/singles/01-broken-world.mp3?v=7.8', cover: 'assets/images/singles/01-broken-world.jpg' },
     { title: 'To the Unknown', album: '2º Álbum • 2026+', src: 'assets/audio/singles/02-to-the-unknown.mp3?v=7.8', cover: 'assets/images/singles/02-to-the-unknown.jpg' },
     { title: 'For the Ancient One', album: '2º Álbum • 2026+', src: 'assets/audio/singles/03-for-the-ancient-one.mp3?v=7.8', cover: 'assets/images/singles/03-for-the-ancient-one.jpg' },
@@ -1249,11 +1250,24 @@ document.addEventListener('DOMContentLoaded', () => {
       
       if (typeof genesisLyrics !== 'undefined' && genesisLyrics[trackIdx]) {
         const item = genesisLyrics[trackIdx];
+        const lyricsBadgeEl = document.getElementById('lyrics-badge');
         if (lyricsModalTitle) lyricsModalTitle.textContent = item.title;
         if (lyricsModalText) lyricsModalText.textContent = item.lyrics;
+        if (lyricsBadgeEl) {
+          if (item.badge) {
+            lyricsBadgeEl.textContent = item.badge;
+          } else {
+            const tDict = (typeof translations !== 'undefined' ? translations : (typeof window !== 'undefined' ? window.translations : null));
+            lyricsBadgeEl.textContent = (tDict && tDict[currentLang] && tDict[currentLang].lyrics_badge_genesis) || 'GENESIS (2023) • OFFICIAL LYRICS';
+          }
+        }
         if (lyricsTrackNumber) {
-          const num = trackIdx + 1;
-          lyricsTrackNumber.textContent = 'TRACK ' + (num < 10 ? '0' : '') + num;
+          if (item.trackLabel) {
+            lyricsTrackNumber.textContent = item.trackLabel;
+          } else {
+            const num = trackIdx + 1;
+            lyricsTrackNumber.textContent = 'TRACK ' + (num < 10 ? '0' : '') + num;
+          }
         }
         if (lyricsModal) {
           lyricsModal.classList.add('active');
@@ -1936,5 +1950,29 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
+  // ==========================================
+  // FLOATING HERO RELEASE WIDGET (WAR IS HELL)
+  // ==========================================
+  const floatingReleaseCard = document.getElementById('war-is-hell-floating');
+  const closeFloatingReleaseBtn = document.getElementById('close-floating-release');
+  if (floatingReleaseCard && closeFloatingReleaseBtn) {
+    closeFloatingReleaseBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      floatingReleaseCard.classList.add('is-closed');
+      setTimeout(() => {
+        floatingReleaseCard.style.display = 'none';
+      }, 320);
+    });
+  }
+
+  // Hero "New Single: War is Hell" badge opens the Singles tab smoothly
+  const heroSinglesBadge = document.getElementById('hero-open-singles-badge');
+  if (heroSinglesBadge) {
+    heroSinglesBadge.addEventListener('click', () => {
+      const singlesTabBtn = document.getElementById('tab-btn-singles');
+      if (singlesTabBtn) singlesTabBtn.click();
+    });
+  }
 
 });

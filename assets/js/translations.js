@@ -6,7 +6,7 @@
 const translations = {
   en: {
     // Top bar & Nav
-    "top_announcement": "Official domain: <strong>perseverametalband.com.br</strong> | Listen to <strong>GENESIS</strong> on all streaming platforms | New single <strong>WAR IS HELL</strong> in production 🤘",
+    "top_announcement": "Official domain: <strong>perseverametalband.com.br</strong> | New Single & Official Video <strong>WAR IS HELL</strong> OUT NOW! 🤘 | Listen to <strong>GENESIS</strong> on all streaming platforms",
     "nav_home": "Home",
     "nav_music": "Music",
     "nav_videos": "Videos",
@@ -28,8 +28,16 @@ const translations = {
     "hero_feat2_title": "Genesis Album",
     "hero_feat2_sub": "13 Conceptual Tracks",
     "hero_feat3_title": "New Single",
-    "hero_feat3_sub": "War is Hell (Coming Soon)",
+    "hero_feat3_sub": "War is Hell (Out Now!)",
     "hero_scroll": "DISCOVER THE SOUND",
+
+    // New Single Spotlight
+    "spotlight_badge": "OUT NOW • NEW SINGLE",
+    "spotlight_subtitle": "OFFICIAL SINGLE & ANIMATED MUSIC VIDEO • 2026",
+    "spotlight_desc": "Our brand-new heavy metal single is officially out! An anti-war epic forged with Persevera's signature triple-guitar assault, now available with its official animated music video on YouTube.",
+    "spotlight_btn_listen": "Listen Now",
+    "spotlight_btn_video": "Watch Official Video",
+    "spotlight_btn_youtube": "YouTube",
 
     // Music section
     "music_subtitle": "DISCOGRAPHY & STREAMING",
@@ -70,6 +78,7 @@ const translations = {
     "s_track6_desc": "Studio track featuring powerful vocals and interlocking guitar harmonies.",
     "s_track7_desc": "Heavy rhythmic drive with commanding riffs and searing guitar solos.",
     "s_track8_desc": "Epic, mystical journey rooted in ancient heavy metal heritage.",
+    "s_track9_desc": "Brand-new anti-war heavy metal epic with crushing riffs, soaring triple guitars, and official animated music video.",
     "hub_title": "PERSEVERA ON STREAMING",
     "platforms_title": "ALSO AVAILABLE ON:",
     "platform_spotify_sub": "Official Artist Profile",
@@ -93,13 +102,17 @@ const translations = {
     "video_playing_badge": "NOW PLAYING",
     "yt_subscribe_btn": "Subscribe to Channel",
     "vtab_all": "ALL VIDEOS",
-    "vtab_animated": "ANIMATED CLIPS (3)",
+    "vtab_animated": "ANIMATED CLIPS (4)",
     "vtab_clips": "CLIPS & TRIBUTES (4)",
     "vtab_genesis": "GENESIS (13 TRACKS)",
+    "badge_new_clip": "NEW CLIP",
     "badge_anim_clip": "ANIMATED CLIP",
     "badge_official_clip": "OFFICIAL CLIP",
     "badge_sabbath_cover": "SABBATH COVER",
     "badge_metallica_cover": "METALLICA COVER",
+    "v_warishell_title": "War is Hell",
+    "v_warishell_sub": "Official Animated Music Video • 2026",
+    "v_warishell_desc": "New single with official animated music video — an anti-war heavy metal epic with three frontline guitars.",
     "v_anim_whiterider_title": "The White Rider",
     "v_anim_whiterider_sub": "Official Animated Video • Apocalypse I",
     "v_anim_whiterider_desc": "Official animated music video for Apocalypse Part I: the White Rider riding to conquer.",
@@ -601,7 +614,7 @@ const translations = {
 
   pt: {
     // Top bar & Nav
-    "top_announcement": "Domínio oficial registrado: <strong>perseverametalband.com.br</strong> | Ouça <strong>GENESIS</strong> em todas as plataformas | Novo single <strong>WAR IS HELL</strong> em produção 🤘",
+    "top_announcement": "Domínio oficial registrado: <strong>perseverametalband.com.br</strong> | Novo single e clipe oficial <strong>WAR IS HELL</strong> JÁ DISPONÍVEL! 🤘 | Ouça <strong>GENESIS</strong> em todas as plataformas",
     "nav_home": "Início",
     "nav_music": "Músicas",
     "nav_videos": "Vídeos",
@@ -623,8 +636,16 @@ const translations = {
     "hero_feat2_title": "Álbum Genesis",
     "hero_feat2_sub": "13 faixas conceituais",
     "hero_feat3_title": "Novo Single",
-    "hero_feat3_sub": "War is Hell (Em breve)",
+    "hero_feat3_sub": "War is Hell (Já Disponível!)",
     "hero_scroll": "DESCUBRA O SOM",
+
+    // Destaque Novo Single
+    "spotlight_badge": "LANÇAMENTO • NOVO SINGLE",
+    "spotlight_subtitle": "SINGLE OFICIAL & CLIPE ANIMADO • 2026",
+    "spotlight_desc": "Nosso novo single já está oficialmente no ar! Um épico antibélico de Heavy Metal forjado com o ataque de três guitarras da Persevera, acompanhado de videoclipe animado oficial no YouTube.",
+    "spotlight_btn_listen": "Ouvir Agora",
+    "spotlight_btn_video": "Assistir Clipe Oficial",
+    "spotlight_btn_youtube": "YouTube",
 
     // Music section
     "music_subtitle": "DISCOGRAFIA & STREAMING",
@@ -665,6 +686,7 @@ const translations = {
     "s_track6_desc": "Faixa de estúdio com harmonias de guitarras entrelaçadas e peso constante.",
     "s_track7_desc": "Ritmo pesado com riffs dominantes e solos de guitarra abrasadores.",
     "s_track8_desc": "Viagem épica e mística enraizada no legado clássico do Heavy Metal.",
+    "s_track9_desc": "Novo single épico antibélico com riffs esmagadores, três guitarras afiadas e videoclipe animado oficial.",
     "hub_title": "PERSEVERA NO STREAMING",
     "platforms_title": "DISPONÍVEL TAMBÉM EM:",
     "platform_spotify_sub": "Perfil Oficial do Artista",
@@ -688,13 +710,17 @@ const translations = {
     "video_playing_badge": "REPRODUZINDO",
     "yt_subscribe_btn": "Inscrever-se no Canal",
     "vtab_all": "TODOS OS VÍDEOS",
-    "vtab_animated": "CLIPES ANIMADOS (3)",
+    "vtab_animated": "CLIPES ANIMADOS (4)",
     "vtab_clips": "CLIPES & TRIBUTOS (4)",
     "vtab_genesis": "GÊNESIS (13 FAIXAS)",
+    "badge_new_clip": "NOVO CLIPE",
     "badge_anim_clip": "CLIPE ANIMADO",
     "badge_official_clip": "CLIPE OFICIAL",
     "badge_sabbath_cover": "COVER SABBATH",
     "badge_metallica_cover": "COVER METALLICA",
+    "v_warishell_title": "War is Hell",
+    "v_warishell_sub": "Clipe Animado Oficial • 2026",
+    "v_warishell_desc": "Novo single com videoclipe animado oficial — um épico antibélico de Heavy Metal com três guitarras na linha de frente.",
     "v_anim_whiterider_title": "The White Rider",
     "v_anim_whiterider_sub": "Clipe Animado Oficial • Apocalipse I",
     "v_anim_whiterider_desc": "Clipe animado oficial da Parte I da saga do Apocalipse: o Cavaleiro Branco montado para conquistar.",
@@ -1190,7 +1216,7 @@ const translations = {
 
   es: {
     // Top bar & Nav
-    "top_announcement": "Dominio oficial registrado: <strong>perseverametalband.com.br</strong> | Escucha <strong>GENESIS</strong> en todas las plataformas | Nuevo single <strong>WAR IS HELL</strong> en producción 🤘",
+    "top_announcement": "Dominio oficial registrado: <strong>perseverametalband.com.br</strong> | ¡Nuevo single y videoclip oficial <strong>WAR IS HELL</strong> YA DISPONIBLE! 🤘 | Escucha <strong>GENESIS</strong> en todas las plataformas",
     "nav_home": "Inicio",
     "nav_music": "Música",
     "nav_videos": "Videos",
@@ -1212,8 +1238,16 @@ const translations = {
     "hero_feat2_title": "Álbum Genesis",
     "hero_feat2_sub": "13 temas conceptuales",
     "hero_feat3_title": "Nuevo Single",
-    "hero_feat3_sub": "War is Hell (Próximamente)",
+    "hero_feat3_sub": "War is Hell (¡Ya Disponible!)",
     "hero_scroll": "DESCUBRE EL SONIDO",
+
+    // Destacado Nuevo Single
+    "spotlight_badge": "ESTRENADO • NUEVO SINGLE",
+    "spotlight_subtitle": "SINGLE OFICIAL Y VIDEOCLIP ANIMADO • 2026",
+    "spotlight_desc": "¡Nuestro nuevo single ya está oficialmente disponible! Un épico antibélico de Heavy Metal forjado con el ataque de tres guitarras de Persevera, acompañado de videoclip animado oficial en YouTube.",
+    "spotlight_btn_listen": "Escuchar Ahora",
+    "spotlight_btn_video": "Ver Videoclip Oficial",
+    "spotlight_btn_youtube": "YouTube",
 
     // Music section
     "music_subtitle": "DISCOGRAFÍA & STREAMING",
@@ -1254,6 +1288,7 @@ const translations = {
     "s_track6_desc": "Pista de estudio con armonías de guitarras entrelazadas y peso constante.",
     "s_track7_desc": "Ritmo pesado con riffs dominantes y solos de guitarra abrasadores.",
     "s_track8_desc": "Viaje épico y místico enraizado en el legado clásico del Heavy Metal.",
+    "s_track9_desc": "Nuevo single épico antibélico con riffs demoledores, tres guitarras afiladas y videoclip animado oficial.",
     "hub_title": "PERSEVERA EN STREAMING",
     "platforms_title": "DISPONIBLE TAMBIÉN EN:",
     "platform_spotify_sub": "Perfil Oficial del Artista",
@@ -1277,13 +1312,17 @@ const translations = {
     "video_playing_badge": "REPRODUCIENDO",
     "yt_subscribe_btn": "Suscribirse al Canal",
     "vtab_all": "TODOS LOS VIDEOS",
-    "vtab_animated": "VIDEOCLIPS ANIMADOS (3)",
+    "vtab_animated": "VIDEOCLIPS ANIMADOS (4)",
     "vtab_clips": "VIDEOCLIPS & TRIBUTOS (4)",
     "vtab_genesis": "GÉNESIS (13 PISTAS)",
+    "badge_new_clip": "NUEVO CLIP",
     "badge_anim_clip": "CLIP ANIMADO",
     "badge_official_clip": "VIDEOCLIP OFICIAL",
     "badge_sabbath_cover": "COVER SABBATH",
     "badge_metallica_cover": "COVER METALLICA",
+    "v_warishell_title": "War is Hell",
+    "v_warishell_sub": "Videoclip Animado Oficial • 2026",
+    "v_warishell_desc": "Nuevo single con videoclip animado oficial: un épico antibélico de Heavy Metal con tres guitarras al frente.",
     "v_anim_whiterider_title": "The White Rider",
     "v_anim_whiterider_sub": "Videoclip Animado Oficial • Apocalipsis I",
     "v_anim_whiterider_desc": "Videoclip animado oficial de la Parte I del Apocalipsis: el Jinete Blanco cabalgando para conquistar.",
