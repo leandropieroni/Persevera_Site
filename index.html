@@ -73,7 +73,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
   <!-- Main CSS -->
-  <link rel="stylesheet" href="assets/css/style.css?v=9.9">
+  <link rel="stylesheet" href="assets/css/style.css?v=10.0">
 </head>
 <body>
 
@@ -1023,8 +1023,8 @@
           <div class="video-player-frame">
             <iframe 
               id="main-video-iframe"
-              src="https://www.youtube.com/embed/iftDVTx3WW0?enablejsapi=1&feature=oembed" 
-              title="Persevera - War is Hell (Official Music Video)" 
+              src="https://www.youtube.com/embed/qHdu8dYDeeE?enablejsapi=1&rel=0" 
+              title="Persevera - War Is Hell (Official Music Video)" 
               frameborder="0" 
               referrerpolicy="strict-origin-when-cross-origin"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" 
@@ -1034,7 +1034,7 @@
               id="main-video-native"
               controls
               preload="metadata"
-              poster="https://img.youtube.com/vi/iftDVTx3WW0/hqdefault.jpg"
+              poster="https://img.youtube.com/vi/qHdu8dYDeeE/hqdefault.jpg"
               style="display: none;">
             </video>
           </div>
@@ -1043,7 +1043,7 @@
             <div class="v-details">
               <span class="v-badge"><i class="fa-solid fa-play"></i> <span data-i18n="video_playing_badge">NOW PLAYING</span></span>
               <h3 id="video-current-title" data-i18n="v_warishell_title">War is Hell</h3>
-              <p id="video-current-desc" data-i18n="v_warishell_desc">New single with official animated music video — an anti-war heavy metal epic with three frontline guitars.</p>
+              <p id="video-current-desc" data-i18n="v_warishell_desc">Official animated music video — 100% independent production conceived and produced by Persevera.</p>
             </div>
             <a href="https://www.youtube.com/@perseverametalband?sub_confirmation=1" target="_blank" rel="noopener" class="btn-yt-sub">
               <i class="fa-brands fa-youtube"></i> <span data-i18n="yt_subscribe_btn">Subscribe to Channel</span>
@@ -1074,10 +1074,10 @@
 
             <div class="video-carousel-viewport" id="vcarousel-viewport">
               <div class="video-carousel-track" id="vcarousel-track">
-            <!-- 0. Latest Release: War is Hell (Official Animated Music Video on YouTube) -->
-            <div class="video-card active" data-category="animated" data-videoid="iftDVTx3WW0" data-title="War is Hell" data-desc-key="v_warishell_desc" data-title-key="v_warishell_title" data-desc="New single with official animated music video — an anti-war heavy metal epic with three frontline guitars.">
+            <!-- 0. Latest Release: War is Hell (Official Animated Music Video on YouTube + Drive Fallback) -->
+            <div class="video-card active" data-category="animated" data-videoid="qHdu8dYDeeE" data-drive-url="https://drive.google.com/file/d/1RGeZ4YqaiC0DCeuCQUuJ-9FVTfn8tlRq/preview" data-title="War is Hell" data-desc-key="v_warishell_desc" data-title-key="v_warishell_title" data-desc="Official animated music video — 100% independent production conceived and produced by Persevera.">
               <div class="v-thumb">
-                <img src="https://img.youtube.com/vi/iftDVTx3WW0/hqdefault.jpg" alt="War is Hell (Official Music Video)" loading="lazy">
+                <img src="https://img.youtube.com/vi/qHdu8dYDeeE/hqdefault.jpg" alt="War is Hell (Official Music Video)" loading="lazy">
                 <div class="v-play-overlay"><i class="fa-solid fa-play"></i></div>
                 <span class="v-track-badge clip-badge"><i class="fa-solid fa-fire"></i> <span data-i18n="badge_new_clip">NOVO CLIPE</span></span>
               </div>
@@ -2551,7 +2551,7 @@
 
   <!-- LIGHTBOX MODAL FOR PHOTOS -->
   
-  <!-- CINEMATIC NEW SINGLE LAUNCH MODAL: WAR IS HELL -->
+  <!-- CINEMATIC NEW SINGLE LAUNCH MODAL: WAR IS HELL (OFFICIAL MUSIC VIDEO) -->
   <div class="release-modal" id="war-is-hell-modal" aria-hidden="true" role="dialog" aria-labelledby="release-modal-title">
     <div class="release-modal-backdrop" id="release-modal-backdrop"></div>
     <div class="release-modal-dialog">
@@ -2562,7 +2562,7 @@
       <div class="release-modal-hero">
         <img
           src="assets/images/singles/06-war-is-hell-wide.jpg"
-          alt="Persevera - War is Hell (Official Single Cover)"
+          alt="Persevera - War is Hell (Official Music Video)"
           class="release-modal-img"
           srcset="assets/images/mobile/singles/06-war-is-hell-wide.jpg 480w, assets/images/singles/06-war-is-hell-wide.jpg 1400w"
           sizes="(max-width: 768px) 95vw, 840px"
@@ -2571,33 +2571,36 @@
         <div class="release-modal-hero-fade"></div>
         <span class="release-modal-badge">
           <span class="spotlight-pulse"></span>
-          <span data-i18n="spotlight_badge">OUT NOW • NEW SINGLE</span>
+          <span data-i18n="spotlight_badge">OUT NOW • OFFICIAL MUSIC VIDEO</span>
         </span>
-        <button type="button" class="release-modal-play-center btn-watch-theater release-modal-action-close" data-videoid="iftDVTx3WW0" data-title="War is Hell" aria-label="Watch War is Hell Official Video">
+        <button type="button" class="release-modal-play-center btn-watch-theater release-modal-action-close" data-videoid="qHdu8dYDeeE" data-title="War is Hell" aria-label="Watch War is Hell Official Music Video">
           <i class="fa-solid fa-play"></i>
         </button>
       </div>
 
       <div class="release-modal-content">
         <div class="release-modal-eyebrow">
-          <i class="fa-solid fa-fire-flame-curved"></i>
-          <span data-i18n="spotlight_subtitle">OFFICIAL SINGLE & ANIMATED MUSIC VIDEO • 2026</span>
+          <i class="fa-solid fa-film"></i>
+          <span data-i18n="spotlight_subtitle">OFFICIAL ANIMATED MUSIC VIDEO • YOUTUBE & SPOTIFY</span>
         </div>
         <h2 class="release-modal-title" id="release-modal-title">WAR IS HELL</h2>
         <p class="release-modal-desc" data-i18n="spotlight_desc">
-          Our brand-new heavy metal single is officially out! An anti-war epic forged with Persevera's signature triple-guitar assault, now available with its official animated music video on YouTube.
+          The official animated music video for "War Is Hell" is out now! A 100% independent audiovisual production conceived and created by Persevera — watch it on YouTube and stream the single on Spotify.
         </p>
 
         <div class="release-modal-actions">
-          <button type="button" class="btn btn-primary btn-play-track release-modal-action-close" data-audio-src="assets/audio/singles/06-war-is-hell.mp3?v=9.6" data-title="War is Hell" data-album="2º Álbum • 2026+">
-            <i class="fa-solid fa-play"></i> <span data-i18n="spotlight_btn_listen">Listen Now</span>
+          <button type="button" class="btn btn-primary btn-watch-theater release-modal-action-close" data-videoid="qHdu8dYDeeE" data-title="War is Hell">
+            <i class="fa-solid fa-play"></i> <span data-i18n="spotlight_btn_video">Watch Official Video</span>
           </button>
-          <button type="button" class="btn btn-secondary btn-watch-theater release-modal-action-close" data-videoid="iftDVTx3WW0" data-title="War is Hell">
-            <i class="fa-brands fa-youtube"></i> <span data-i18n="spotlight_btn_video">Watch Official Video</span>
-          </button>
-          <a href="https://www.youtube.com/watch?v=iftDVTx3WW0" target="_blank" rel="noopener" class="btn btn-outline">
-            <i class="fa-solid fa-arrow-up-right-from-square"></i> <span data-i18n="spotlight_btn_youtube">YouTube</span>
+          <a href="https://open.spotify.com/track/28s3xVPxhwCcPT38zqhvmr" target="_blank" rel="noopener" class="btn btn-spotify-modal">
+            <i class="fa-brands fa-spotify"></i> <span data-i18n="spotlight_btn_spotify">Spotify</span>
           </a>
+          <a href="https://www.youtube.com/watch?v=qHdu8dYDeeE" target="_blank" rel="noopener" class="btn btn-secondary">
+            <i class="fa-brands fa-youtube"></i> <span data-i18n="spotlight_btn_youtube">YouTube</span>
+          </a>
+          <button type="button" class="btn btn-outline btn-play-track release-modal-action-close" data-audio-src="assets/audio/singles/06-war-is-hell.mp3?v=9.6" data-title="War is Hell" data-album="2º Álbum • 2026+">
+            <i class="fa-solid fa-headphones"></i> <span data-i18n="spotlight_btn_listen">Listen Now</span>
+          </button>
           <button type="button" class="btn btn-outline btn-lyrics-modal release-modal-action-close" data-track-index="13" data-track-title="War is Hell">
             <i class="fa-solid fa-align-left"></i> <span data-i18n="btn_lyrics">Lyrics</span>
           </button>
@@ -2831,8 +2834,8 @@
   </aside>
 
   <!-- Scripts -->
-  <script src="assets/js/translations.js?v=9.8"></script>
-  <script src="assets/js/lyrics-data.js?v=9.8"></script>
-  <script src="assets/js/main.js?v=9.8"></script>
+  <script src="assets/js/translations.js?v=10.0"></script>
+  <script src="assets/js/lyrics-data.js?v=10.0"></script>
+  <script src="assets/js/main.js?v=10.0"></script>
 </body>
 </html>

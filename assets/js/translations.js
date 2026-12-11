@@ -6,7 +6,7 @@
 const translations = {
   en: {
     // Top bar & Nav
-    "top_announcement": "Official domain: <strong>perseverametalband.com.br</strong> | New Single & Official Video <strong>WAR IS HELL</strong> OUT NOW! 🤘 | Listen to <strong>GENESIS</strong> on all streaming platforms",
+    "top_announcement": "Official domain: <strong>perseverametalband.com.br</strong> | Official Music Video <strong>WAR IS HELL</strong> OUT NOW on YouTube & Spotify! 🤘 | Listen to <strong>GENESIS</strong>",
     "nav_home": "Home",
     "nav_music": "Music",
     "nav_videos": "Videos",
@@ -32,11 +32,12 @@ const translations = {
     "hero_scroll": "DISCOVER THE SOUND",
 
     // New Single Spotlight
-    "spotlight_badge": "OUT NOW • NEW SINGLE",
-    "spotlight_subtitle": "OFFICIAL SINGLE & ANIMATED MUSIC VIDEO • 2026",
-    "spotlight_desc": "Our brand-new heavy metal single is officially out! An anti-war epic forged with Persevera's signature triple-guitar assault, now available with its official animated music video on YouTube.",
+    "spotlight_badge": "OUT NOW • OFFICIAL MUSIC VIDEO",
+    "spotlight_subtitle": "OFFICIAL ANIMATED MUSIC VIDEO • YOUTUBE & SPOTIFY",
+    "spotlight_desc": "The official animated music video for \"War Is Hell\" is out now! A 100% independent audiovisual production conceived and created by Persevera — watch it on YouTube and stream the single on Spotify.",
     "spotlight_btn_listen": "Listen Now",
     "spotlight_btn_video": "Watch Official Video",
+    "spotlight_btn_spotify": "Spotify",
     "spotlight_btn_youtube": "YouTube",
 
     // Music section
@@ -112,7 +113,7 @@ const translations = {
     "badge_metallica_cover": "METALLICA COVER",
     "v_warishell_title": "War is Hell",
     "v_warishell_sub": "Official Animated Music Video • 2026",
-    "v_warishell_desc": "New single with official animated music video — an anti-war heavy metal epic with three frontline guitars.",
+    "v_warishell_desc": "Official animated music video — 100% independent production conceived and produced by Persevera. Now on YouTube & Spotify.",
     "v_anim_whiterider_title": "The White Rider",
     "v_anim_whiterider_sub": "Official Animated Video • Apocalypse I",
     "v_anim_whiterider_desc": "Official animated music video for Apocalypse Part I: the White Rider riding to conquer.",
@@ -614,7 +615,7 @@ const translations = {
 
   pt: {
     // Top bar & Nav
-    "top_announcement": "Domínio oficial registrado: <strong>perseverametalband.com.br</strong> | Novo single e clipe oficial <strong>WAR IS HELL</strong> JÁ DISPONÍVEL! 🤘 | Ouça <strong>GENESIS</strong> em todas as plataformas",
+    "top_announcement": "Domínio oficial registrado: <strong>perseverametalband.com.br</strong> | Clipe oficial <strong>WAR IS HELL</strong> JÁ DISPONÍVEL no YouTube e Spotify! 🤘 | Ouça <strong>GENESIS</strong>",
     "nav_home": "Início",
     "nav_music": "Músicas",
     "nav_videos": "Vídeos",
@@ -640,11 +641,12 @@ const translations = {
     "hero_scroll": "DESCUBRA O SOM",
 
     // Destaque Novo Single
-    "spotlight_badge": "LANÇAMENTO • NOVO SINGLE",
-    "spotlight_subtitle": "SINGLE OFICIAL & CLIPE ANIMADO • 2026",
-    "spotlight_desc": "Nosso novo single já está oficialmente no ar! Um épico antibélico de Heavy Metal forjado com o ataque de três guitarras da Persevera, acompanhado de videoclipe animado oficial no YouTube.",
+    "spotlight_badge": "LANÇAMENTO • CLIPE OFICIAL",
+    "spotlight_subtitle": "CLIPE ANIMADO OFICIAL • YOUTUBE & SPOTIFY",
+    "spotlight_desc": "O videoclipe animado oficial de \"War Is Hell\" já está no ar! Uma produção audiovisual 100% independente concebida e produzida pela Persevera — assista no YouTube e ouça também no Spotify.",
     "spotlight_btn_listen": "Ouvir Agora",
     "spotlight_btn_video": "Assistir Clipe Oficial",
+    "spotlight_btn_spotify": "Spotify",
     "spotlight_btn_youtube": "YouTube",
 
     // Music section
@@ -720,7 +722,7 @@ const translations = {
     "badge_metallica_cover": "COVER METALLICA",
     "v_warishell_title": "War is Hell",
     "v_warishell_sub": "Clipe Animado Oficial • 2026",
-    "v_warishell_desc": "Novo single com videoclipe animado oficial — um épico antibélico de Heavy Metal com três guitarras na linha de frente.",
+    "v_warishell_desc": "Videoclipe animado oficial — produção 100% independente concebida e produzida pela Persevera. Já disponível no YouTube e Spotify.",
     "v_anim_whiterider_title": "The White Rider",
     "v_anim_whiterider_sub": "Clipe Animado Oficial • Apocalipse I",
     "v_anim_whiterider_desc": "Clipe animado oficial da Parte I da saga do Apocalipse: o Cavaleiro Branco montado para conquistar.",
@@ -1216,7 +1218,7 @@ const translations = {
 
   es: {
     // Top bar & Nav
-    "top_announcement": "Dominio oficial registrado: <strong>perseverametalband.com.br</strong> | ¡Nuevo single y videoclip oficial <strong>WAR IS HELL</strong> YA DISPONIBLE! 🤘 | Escucha <strong>GENESIS</strong> en todas las plataformas",
+    "top_announcement": "Dominio oficial registrado: <strong>perseverametalband.com.br</strong> | ¡Videoclip oficial <strong>WAR IS HELL</strong> YA DISPONIBLE en YouTube y Spotify! 🤘 | Escucha <strong>GENESIS</strong>",
     "nav_home": "Inicio",
     "nav_music": "Música",
     "nav_videos": "Videos",
@@ -1242,11 +1244,12 @@ const translations = {
     "hero_scroll": "DESCUBRE EL SONIDO",
 
     // Destacado Nuevo Single
-    "spotlight_badge": "ESTRENADO • NUEVO SINGLE",
-    "spotlight_subtitle": "SINGLE OFICIAL Y VIDEOCLIP ANIMADO • 2026",
-    "spotlight_desc": "¡Nuestro nuevo single ya está oficialmente disponible! Un épico antibélico de Heavy Metal forjado con el ataque de tres guitarras de Persevera, acompañado de videoclip animado oficial en YouTube.",
+    "spotlight_badge": "ESTRENO • VIDEOCLIP OFICIAL",
+    "spotlight_subtitle": "VIDEOCLIP ANIMADO OFICIAL • YOUTUBE Y SPOTIFY",
+    "spotlight_desc": "¡El videoclip animado oficial de \"War Is Hell\" ya está disponible! Una producción audiovisual 100% independiente concebida y creada por Persevera — míralo en YouTube y escúchalo en Spotify.",
     "spotlight_btn_listen": "Escuchar Ahora",
     "spotlight_btn_video": "Ver Videoclip Oficial",
+    "spotlight_btn_spotify": "Spotify",
     "spotlight_btn_youtube": "YouTube",
 
     // Music section
@@ -1322,7 +1325,7 @@ const translations = {
     "badge_metallica_cover": "COVER METALLICA",
     "v_warishell_title": "War is Hell",
     "v_warishell_sub": "Videoclip Animado Oficial • 2026",
-    "v_warishell_desc": "Nuevo single con videoclip animado oficial: un épico antibélico de Heavy Metal con tres guitarras al frente.",
+    "v_warishell_desc": "Videoclip animado oficial — producción 100% independiente concebida y creada por Persevera. Ya disponible en YouTube y Spotify.",
     "v_anim_whiterider_title": "The White Rider",
     "v_anim_whiterider_sub": "Videoclip Animado Oficial • Apocalipsis I",
     "v_anim_whiterider_desc": "Videoclip animado oficial de la Parte I del Apocalipsis: el Jinete Blanco cabalgando para conquistar.",
